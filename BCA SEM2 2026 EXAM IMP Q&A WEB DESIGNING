@@ -1,0 +1,547 @@
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<title>Web Designing Important Questions</title>  
+<style>  
+    body {  
+        background: linear-gradient(to right, #0f2027, #203a43, #2c5364);  
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;  
+        margin: 0;  
+        padding: 0;  
+        display: flex;  
+        justify-content: center;  
+        align-items: center;  
+        height: 100vh;  
+        color: #fff;  
+    }  
+    .heading-container {  
+        text-align: center;  
+        animation: fadeIn 2s ease-in-out;  
+    }  
+    .heading-container h1 {  
+        font-size: 4em;  
+        background: linear-gradient(90deg, #ff6a00, #ee0979);  
+        -webkit-background-clip: text;  
+        -webkit-text-fill-color: transparent;  
+        letter-spacing: 2px;  
+        margin-bottom: 20px;  
+        animation: glow 2s infinite alternate;  
+    }  
+    .heading-container h2 {  
+        font-size: 2em;  
+        color: #ffd700;  
+        letter-spacing: 1px;  
+        margin-bottom: 10px;  
+    }  
+    .heading-container h3 {  
+        font-size: 1.5em;  
+        color: #00ffff;  
+        letter-spacing: 1px;  
+    }  @keyframes glow {  
+    0% { text-shadow: 0 0 10px #ff6a00, 0 0 20px #ee0979, 0 0 30px #ff6a00; }  
+    100% { text-shadow: 0 0 20px #ee0979, 0 0 30px #ff6a00, 0 0 40px #ee0979; }  
+}  
+
+@keyframes fadeIn {  
+    from { opacity: 0; transform: translateY(-50px); }  
+    to { opacity: 1; transform: translateY(0); }  
+}
+
+</style>  
+</head>  
+<body>  <div class="heading-container">  
+    <h1>Developed by Kum Unorthodox</h1>  
+    <h2>BCA Semester 2</h2>  
+    <h3>Important Questions & Answers - Subject: Web<!-- Unit 1 Heading -->  
+<div style="text-align:center; margin-top:50px;">  
+    <h1 style="font-size:3em; color:#ff4500; text-shadow: 2px 2px 10px #000000; letter-spacing:2px;">  
+        Unit 1: Internet Fundamentals & HTML  
+    </h1>  
+    <hr style="width:50%; border:2px solid #00ffff; margin-top:10px; margin-bottom:30px;">  
+</div> Designing</h3>  
+</div>  </body>  
+</html><!-- Q1: Internet, Intranet and Extranet -->  
+<div style="margin:40px; font-family:Arial, sans-serif; line-height:1.8; color:#222222;">  
+    <h2 style="color:#1e90ff; font-size:2.2em; text-shadow: 1px 1px 5px #888888;">  
+        ✅ Q1. Explain Internet, Intranet and Extranet. Also write the difference between them.  
+    </h2>  <p style="margin-top:20px; font-size:1.1em;">  
+    <strong>Introduction:</strong><br>  
+    In today’s digital world, communication and information sharing are done through networks.   
+    The three most commonly used network systems are <strong>Internet, Intranet and Extranet</strong>.   
+    Though they are related to each other, their purpose, access level and usage are different.  
+</p>  
+
+<hr style="border:1px dashed #00bfff; margin:30px 0;">  
+
+<h3 style="color:#ff4500; font-size:1.8em;">1️⃣ Internet</h3>  
+<p style="font-size:1.1em;">  
+    The Internet is a global network of networks that connects millions of computers all over the world.  
+    It allows users to:  
+    <ul style="margin-left:20px; color:#555555;">  
+        <li>Send and receive emails</li>  
+        <li>Browse websites</li>  
+        <li>Share information</li>  
+        <li>Use online services</li>  
+    </ul>  
+    The Internet is public and anyone can access it using an internet connection.  
+</p>  
+<p style="font-style:italic; color:#008000;">Example: Google, YouTube, Online shopping websites.</p>  
+<p style="font-size:1.1em;"><strong>Features of Internet:</strong>  
+    <ul style="margin-left:20px; color:#555555;">  
+        <li>Worldwide connectivity</li>  
+        <li>Public access</li>  
+        <li>Uses TCP/IP protocol</li>  
+        <li>Large amount of information available</li>  
+    </ul>  
+</p>  
+
+<hr style="border:1px dashed #00bfff; margin:30px 0;">  
+
+<h3 style="color:#ff4500; font-size:1.8em;">2️⃣ Intranet</h3>  
+<p style="font-size:1.1em;">  
+    An Intranet is a private network used inside an organization. It is designed for:  
+    <ul style="margin-left:20px; color:#555555;">  
+        <li>Employees communication</li>  
+        <li>Sharing company documents</li>  
+        <li>Internal announcements</li>  
+        <li>Internal data management</li>  
+    </ul>  
+    Only authorized users of the organization can access it.  
+</p>  
+<p style="font-style:italic; color:#008000;">Example: College internal portal, Company employee dashboard.</p>  
+<p style="font-size:1.1em;"><strong>Features of Intranet:</strong>  
+    <ul style="margin-left:20px; color:#555555;">  
+        <li>Private network</li>  
+        <li>Secure and restricted access</li>  
+        <li>Used within one organization</li>  
+        <li>Improves internal communication</li>  
+    </ul>  
+</p>  
+
+<hr style="border:1px dashed #00bfff; margin:30px 0;">  
+
+<h3 style="color:#ff4500; font-size:1.8em;">3️⃣ Extranet</h3>  
+<p style="font-size:1.1em;">  
+    An Extranet is an extension of Intranet that allows limited access to external users.   
+    It is used when an organization wants to:  
+    <ul style="margin-left:20px; color:#555555;">  
+        <li>Share data with suppliers</li>  
+        <li>Connect with customers</li>  
+        <li>Communicate with business partners</li>  
+    </ul>  
+    It is partially private and partially public.  
+</p>  
+<p style="font-style:italic; color:#008000;">Example: Supplier login portal of a company.</p>  
+<p style="font-size:1.1em;"><strong>Features of Extranet:</strong>  
+    <ul style="margin-left:20px; color:#555555;">  
+        <li>Controlled external access</li>  
+        <li>Secure data sharing</li>  
+        <li>Used for business collaboration</li>  
+    </ul>  
+</p>  
+
+<hr style="border:2px dotted #ff1493; margin:30px 0;">  
+
+<h3 style="color:#8a2be2; font-size:1.8em;">Difference Between Internet, Intranet and Extranet</h3>  
+<table style="width:100%; border-collapse:collapse; margin-top:15px; font-size:1.1em;">  
+    <tr style="background-color:#f0f8ff; text-align:left;">  
+        <th style="border:1px solid #00bfff; padding:10px;">Basis</th>  
+        <th style="border:1px solid #00bfff; padding:10px;">Internet</th>  
+        <th style="border:1px solid #00bfff; padding:10px;">Intranet</th>  
+        <th style="border:1px solid #00bfff; padding:10px;">Extranet</th>  
+    </tr>  
+    <tr>  
+        <td style="border:1px solid #00bfff; padding:10px;">Access</td>  
+        <td style="border:1px solid #00bfff; padding:10px;">Public</td>  
+        <td style="border:1px solid #00bfff; padding:10px;">Private</td>  
+        <td style="border:1px solid #00bfff; padding:10px;">Limited external access</td>  
+    </tr>  
+    <tr>  
+        <td style="border:1px solid #00bfff; padding:10px;">Users</td>  
+        <td style="border:1px solid #00bfff; padding:10px;">Anyone</td>  
+        <td style="border:1px solid #00bfff; padding:10px;">Organization employees</td>  
+        <td style="border:1px solid #00bfff; padding:10px;">Employees + External partners</td>  
+    </tr>  
+    <tr>  
+        <td style="border:1px solid #00bfff; padding:10px;">Security</td>  
+        <td style="border:1px solid #00bfff; padding:10px;">Less controlled</td>  
+        <td style="border:1px solid #00bfff; padding:10px;">Highly secure</td>  
+        <td style="border:1px solid #00bfff; padding:10px;">Moderately secure</td>  
+    </tr>  
+    <tr>  
+        <td style="border:1px solid #00bfff; padding:10px;">Purpose</td>  
+        <td style="border:1px solid #00bfff; padding:10px;">Global communication</td>  
+        <td style="border:1px solid #00bfff; padding:10px;">Internal communication</td>  
+        <td style="border:1px solid #00bfff; padding:10px;">Business collaboration</td>  
+    </tr>  
+</table>  
+
+<hr style="border:2px dashed #00bfff; margin:30px 0;">  
+
+<p style="font-size:1.1em; font-weight:bold; color:#dc143c;">  
+    Conclusion:<br>  
+    Internet, Intranet and Extranet are important networking systems used for communication and data sharing.   
+    The Internet is open to everyone, the Intranet is restricted within an organization,   
+    and the Extranet allows controlled access to outside users. Understanding the difference   
+    between them is important in web designing and networking concepts.  
+</p>
+
+</div><!-- Q2: HTML and Basic Structure -->  
+<div style="margin:40px; font-family:Arial, sans-serif; line-height:1.8; color:#222222;">  
+    <h2 style="color:#1e90ff; font-size:2.2em; text-shadow: 1px 1px 5px #888888;">  
+        ✅ Q2. What is HTML? Explain the basic structure of an HTML document.  
+    </h2>  <p style="margin-top:20px; font-size:1.1em;">  
+    <strong>Introduction:</strong><br>  
+    HTML stands for <strong>HyperText Markup Language</strong>. It is the standard markup language used to create web pages and web applications.   
+    HTML is used to design the structure of a web page. It tells the web browser how to display text, images, links, tables, forms and other content.   
+    HTML is not a programming language. It is a markup language that uses <strong>tags</strong> to define elements on a webpage.  
+</p>  
+
+<hr style="border:1px dashed #00bfff; margin:30px 0;">  
+
+<h3 style="color:#ff4500; font-size:1.8em;">Basic Structure of an HTML Document</h3>  
+<p style="font-size:1.1em;">  
+    Every HTML document follows a standard structure. The main parts of an HTML document are:  
+    <ol style="margin-left:20px; color:#555555;">  
+        <li>&lt;!DOCTYPE html&gt;</li>  
+        <li>&lt;html&gt;</li>  
+        <li>&lt;head&gt;</li>  
+        <li>&lt;title&gt;</li>  
+        <li>&lt;body&gt;</li>  
+    </ol>  
+</p>  
+
+<p style="font-size:1.1em; margin-top:15px;">  
+    Below is the basic structure example:  
+</p>  
+<pre style="background-color:#f8f8f8; border-left:5px solid #1e90ff; padding:15px; overflow-x:auto;">
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Web Page</title>
+</head>
+<body>
+<h1>Welcome to My Website</h1>
+<p>This is a simple HTML page.</p>
+</body>
+</html>
+</pre>
+
+<hr style="border:1px dashed #00bfff; margin:30px 0;">  
+
+<h3 style="color:#ff4500; font-size:1.8em;">Explanation of Each Tag</h3>  
+
+<p style="font-size:1.1em;">  
+    <strong>1. &lt;!DOCTYPE html&gt;</strong><br>  
+    This declaration defines that the document is an HTML5 document. It helps the browser to understand the version of HTML being used.  
+</p>  
+
+<p style="font-size:1.1em;">  
+    <strong>2. &lt;html&gt; Tag:</strong><br>  
+    This is the root element of an HTML document. All other elements are written inside this tag.  
+</p>  
+
+<p style="font-size:1.1em;">  
+    <strong>3. &lt;head&gt; Tag:</strong><br>  
+    The head section contains meta-information about the webpage. It does not display content directly on the webpage.  
+    It may include:  
+    <ul style="margin-left:20px; color:#555555;">  
+        <li>Title of the page</li>  
+        <li>Meta tags</li>  
+        <li>CSS links</li>  
+        <li>JavaScript links</li>  
+    </ul>  
+</p>  
+
+<p style="font-size:1.1em;">  
+    <strong>4. &lt;title&gt; Tag:</strong><br>  
+    The title tag defines the title of the webpage. The title appears on the browser tab.  
+</p>  
+
+<p style="font-size:1.1em;">  
+    <strong>5. &lt;body&gt; Tag:</strong><br>  
+    The body section contains all the visible content of the webpage such as:  
+    <ul style="margin-left:20px; color:#555555;">  
+        <li>Headings</li>  
+        <li>Paragraphs</li>  
+        <li>Images</li>  
+        <li>Links</li>  
+        <li>Tables</li>  
+        <li>Forms</li>  
+    </ul>  
+    Whatever is written inside the body tag is displayed in the browser.  
+</p>  
+
+<hr style="border:2px dotted #ff1493; margin:30px 0;">  
+
+<h3 style="color:#8a2be2; font-size:1.8em;">Features of HTML</h3>  
+<ul style="margin-left:20px; font-size:1.1em; color:#555555;">  
+    <li>Simple and easy to learn</li>  
+    <li>Platform independent</li>  
+    <li>Used with CSS and JavaScript</li>  
+    <li>Supported by all web browsers</li>  
+</ul>  
+
+<hr style="border:2px dashed #00bfff; margin:30px 0;">  
+
+<p style="font-size:1.1em; font-weight:bold; color:#dc143c;">  
+    Conclusion:<br>  
+    HTML is the foundation of web designing. It provides the basic structure of a webpage using tags and elements.   
+    Every HTML document follows a fixed structure including DOCTYPE, html, head and body tags.   
+    Understanding the basic structure of HTML is essential for creating professional web pages.  
+</p>
+
+</div><!-- Q3: WWW, Web Browser, Web Server -->  
+<div style="margin:40px; font-family:Arial, sans-serif; line-height:1.8; color:#222222;">  
+    <h2 style="color:#1e90ff; font-size:2.2em; text-shadow: 1px 1px 5px #888888;">  
+        ✅ Q3. What is WWW? Explain Web Browser and Web Server in detail.  
+    </h2>  <p style="margin-top:20px; font-size:1.1em;">  
+    <strong>Introduction:</strong><br>  
+    WWW stands for <strong>World Wide Web</strong>. It is a global information system that allows users to access and share information over the Internet.   
+    The World Wide Web consists of millions of interconnected web pages and websites which are linked through hyperlinks.   
+    The WWW works on the client-server model and mainly uses technologies like HTML, HTTP and URL.   
+    It has made communication, education, business and entertainment easier and faster.  
+</p>  
+
+<hr style="border:1px dashed #00bfff; margin:30px 0;">  
+
+<h3 style="color:#ff4500; font-size:1.8em;">1️⃣ World Wide Web (WWW)</h3>  
+<p style="font-size:1.1em;">  
+    The World Wide Web was invented by <strong>Tim Berners-Lee in 1989</strong>. It is not the same as the Internet.   
+    The Internet is a global network of computers, while the WWW is a service that runs on the Internet.   
+    The WWW is a collection of:  
+    <ul style="margin-left:20px; color:#555555;">  
+        <li>Web pages</li>  
+        <li>Websites</li>  
+        <li>Hyperlinks</li>  
+        <li>Multimedia content</li>  
+    </ul>  
+    These web pages are written in HTML and are accessed through web browsers.  
+</p>  
+
+<h3 style="color:#ff4500; font-size:1.8em;">Components of WWW</h3>  
+<ol style="margin-left:20px; font-size:1.1em; color:#555555;">  
+    <li><strong>HTML (HyperText Markup Language):</strong> Used to create and design web pages.</li>  
+    <li><strong>HTTP (HyperText Transfer Protocol):</strong> Used for communication between browser and server.</li>  
+    <li><strong>URL (Uniform Resource Locator):</strong> It is the address of a webpage.</li>  
+</ol>  
+
+<h3 style="color:#ff4500; font-size:1.8em;">Working of WWW</h3>  
+<p style="font-size:1.1em;">  
+    The working of WWW follows these steps:  
+    <ol style="margin-left:20px; color:#555555;">  
+        <li>The user enters a URL in the web browser.</li>  
+        <li>The browser sends a request to the web server using HTTP.</li>  
+        <li>The web server receives the request and processes it.</li>  
+        <li>The server sends the requested webpage back to the browser.</li>  
+        <li>The browser interprets HTML, CSS and JavaScript and displays the page.</li>  
+    </ol>  
+    This process happens within seconds.  
+</p>  
+
+<h3 style="color:#ff4500; font-size:1.8em;">Advantages of WWW</h3>  
+<ul style="margin-left:20px; font-size:1.1em; color:#555555;">  
+    <li>Easy access to information</li>  
+    <li>Global communication</li>  
+    <li>Online education and e-commerce</li>  
+    <li>Multimedia support</li>  
+    <li>Fast data sharing</li>  
+</ul>  
+
+<hr style="border:1px dashed #00bfff; margin:30px 0;">  
+
+<h3 style="color:#ff4500; font-size:1.8em;">2️⃣ Web Browser</h3>  
+<p style="font-size:1.1em;">  
+    A Web Browser is a client-side software application used to access and display web pages from the World Wide Web.   
+    It acts as an interface between the user and the web server.  
+</p>  
+
+<p style="font-size:1.1em;">  
+    <strong>Examples of Web Browsers:</strong><br>  
+    Google Chrome, Mozilla Firefox, Microsoft Edge, Safari  
+</p>  
+
+<p style="font-size:1.1em;">  
+    <strong>Functions of Web Browser:</strong>  
+    <ul style="margin-left:20px; color:#555555;">  
+        <li>Sends request to web server</li>  
+        <li>Receives response from server</li>  
+        <li>Interprets HTML, CSS and JavaScript</li>  
+        <li>Displays text, images, videos and forms</li>  
+        <li>Stores cookies and cache</li>  
+        <li>Provides security features</li>  
+    </ul>  
+</p>  
+
+<p style="font-size:1.1em;">  
+    <strong>Features of Web Browser:</strong>  
+    <ul style="margin-left:20px; color:#555555;">  
+        <li>User-friendly interface</li>  
+        <li>Bookmark option</li>  
+        <li>Download manager</li>  
+        <li>Private browsing mode</li>  
+        <li>Extension support</li>  
+    </ul>  
+</p>  
+
+<hr style="border:1px dashed #00bfff; margin:30px 0;">  
+
+<h3 style="color:#ff4500; font-size:1.8em;">3️⃣ Web Server</h3>  
+<p style="font-size:1.1em;">  
+    A Web Server is a computer system or software that stores website files and delivers them to users when requested.   
+    It works continuously to handle requests from different users at the same time.  
+</p>  
+
+<p style="font-size:1.1em;">  
+    <strong>Examples of Web Servers:</strong><br>  
+    Apache HTTP Server, Nginx, Microsoft IIS  
+</p>  
+
+<p style="font-size:1.1em;">  
+    <strong>Functions of Web Server:</strong>  
+    <ul style="margin-left:20px; color:#555555;">  
+        <li>Stores web pages and website data</li>  
+        <li>Processes client requests</li>  
+        <li>Sends response using HTTP protocol</li>  
+        <li>Manages database connectivity</li>  
+        <li>Provides security and authentication</li>  
+    </ul>  
+</p>  
+
+<p style="font-size:1.1em;">  
+    <strong>Types of Web Servers:</strong>  
+    <ul style="margin-left:20px; color:#555555;">  
+        <li>Static Web Server – Sends static content.</li>  
+        <li>Dynamic Web Server – Generates dynamic content using server-side scripts.</li>  
+    </ul>  
+</p>  
+
+<h3 style="color:#ff4500; font-size:1.8em;">Difference Between Web Browser and Web Server</h3>  
+<table style="border-collapse:collapse; width:100%; font-size:1.1em; color:#555555;">  
+    <tr style="background-color:#f0f8ff;">  
+        <th style="border:1px solid #1e90ff; padding:8px;">Basis</th>  
+        <th style="border:1px solid #1e90ff; padding:8px;">Web Browser</th>  
+        <th style="border:1px solid #1e90ff; padding:8px;">Web Server</th>  
+    </tr>  
+    <tr>  
+        <td style="border:1px solid #1e90ff; padding:8px;">Definition</td>  
+        <td style="border:1px solid #1e90ff; padding:8px;">Software used to access websites</td>  
+        <td style="border:1px solid #1e90ff; padding:8px;">System that stores and provides websites</td>  
+    </tr>  
+    <tr>  
+        <td style="border:1px solid #1e90ff; padding:8px;">Location</td>  
+        <td style="border:1px solid #1e90ff; padding:8px;">Installed on user device</td>  
+        <td style="border:1px solid #1e90ff; padding:8px;">Installed on hosting machine</td>  
+    </tr>  
+    <tr>  
+        <td style="border:1px solid #1e90ff; padding:8px;">Main Work</td>  
+        <td style="border:1px solid #1e90ff; padding:8px;">Displays web pages</td>  
+        <td style="border:1px solid #1e90ff; padding:8px;">Processes and sends web pages</td>  
+    </tr>  
+    <tr>  
+        <td style="border:1px solid #1e90ff; padding:8px;">Example</td>  
+        <td style="border:1px solid #1e90ff; padding:8px;">Chrome, Firefox</td>  
+        <td style="border:1px solid #1e90ff; padding:8px;">Apache, IIS</td>  
+    </tr>  
+</table>  
+
+<hr style="border:2px dotted #ff1493; margin:30px 0;">  
+
+<p style="font-size:1.1em; font-weight:bold; color:#dc143c;">  
+    Conclusion:<br>  
+    The World Wide Web is a powerful information system that works over the Internet.   
+    It connects millions of web pages globally. A Web Browse
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Designing Important Questions</title>
+
+<style>
+body {
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #fff;
+}
+
+.heading-container {
+    text-align: center;
+    padding: 80px 20px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+.heading-container h1 {
+    font-size: 4em;
+    background: linear-gradient(90deg, #ff6a00, #ee0979);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    animation: glow 2s infinite alternate;
+}
+
+.heading-container h2 {
+    font-size: 2em;
+    color: #ffd700;
+    margin-bottom: 10px;
+}
+
+.heading-container h3 {
+    font-size: 1.5em;
+    color: #00ffff;
+}
+
+.content {
+    background: white;
+    color: #222;
+    margin: 40px;
+    padding: 40px;
+    border-radius: 10px;
+    line-height: 1.8;
+}
+
+@keyframes glow {
+    0% { text-shadow: 0 0 10px #ff6a00, 0 0 20px #ee0979; }
+    100% { text-shadow: 0 0 20px #ee0979, 0 0 30px #ff6a00; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-50px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="heading-container">
+    <h1>Developed by Kum Unorthodox</h1>
+    <h2>BCA Semester 2</h2>
+    <h3>Important Questions & Answers - Subject: Web Designing</h3>
+</div>
+
+<!-- UNIT 1 -->
+<div class="content">
+
+<div style="text-align:center;">
+    <h1 style="font-size:3em; color:#ff4500;">
+        Unit 1: Internet Fundamentals & HTML
+    </h1>
+    <hr style="width:50%; border:2px solid #00ffff;">
+</div>
+
+<!-- Q1 remains EXACTLY same -->
+<!-- Paste your full Q1 content here -->
+<!-- Then Q2 -->
+<!-- Then Q3, Q4, Q5 -->
+<!-- Continue in same .content div -->
+
+</div>
+
+</body>
+</html>
