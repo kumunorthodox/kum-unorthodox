@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Anime Film Prompt Guide — Kum Unorthodox</title>
+<style>
+:root{--bg:#f7f5f0;--card:#fff;--ink:#16191f;--mut:#596172;--acc:#c4501b;--line:#e4e0d6;--code:#f1ede4;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c121c;--card:#141c2b;--ink:#eef1f7;--mut:#9ca7ba;--acc:#ff9d62;--line:#25304a;--code:#0a0f18}}
+:root[data-theme="dark"]{--bg:#0c121c;--card:#141c2b;--ink:#eef1f7;--mut:#9ca7ba;--acc:#ff9d62;--line:#25304a;--code:#0a0f18}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+.w{max-width:740px;margin:0 auto;padding:20px 18px 56px}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--mut)}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);font-weight:700}
+h1{font:600 34px/1.15 Georgia,"Times New Roman",serif;margin:10px 0 12px}
+h2{font:600 23px/1.25 Georgia,serif;margin:42px 0 6px}
+.lead{font-size:17px;color:var(--mut)}
+p{color:var(--mut);margin:6px 0}
+.by{margin-top:14px;font-size:14px;color:var(--mut)}.by b{color:var(--ink)}
+.grid{display:grid;gap:10px;margin-top:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.card b{display:block;color:var(--ink);margin-bottom:2px}
+.card span{color:var(--mut);font-size:15px}
+.n{color:var(--acc);font:700 13px ui-monospace,monospace;letter-spacing:.08em}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:10px 0 6px}
+.tabs button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 15px;border-radius:999px;font-size:14px;cursor:pointer}
+.tabs button.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+pre{white-space:pre-wrap;word-wrap:break-word;background:var(--code);border:1px solid var(--line);border-radius:12px;padding:14px;font:13px/1.6 ui-monospace,Menlo,monospace;max-height:360px;overflow:auto;margin:10px 0}
+.btn{background:var(--acc);color:#fff;border:0;border-radius:10px;padding:11px 18px;font-size:15px;font-weight:600;cursor:pointer}
+.btn.g{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.msg{color:var(--acc);font-size:14px}
+label{display:block;font-size:13px;color:var(--mut);margin:12px 0 4px}
+input,select,textarea{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+ol{color:var(--mut);padding-left:20px}ol li{margin:6px 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:600;color:var(--ink)}
+details p,details li{font-size:15px}
+.ref a{color:var(--acc);font-weight:600;text-decoration:none}
+.ref a:hover{text-decoration:underline}
+.ref .card{margin:8px 0}
+.tip{border-left:3px solid var(--acc);padding:2px 0 2px 14px;margin:16px 0;color:var(--mut)}
+footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--mut);text-align:center}
+footer b{color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="w">
+<div class="top"><span>Kum Unorthodox</span><button class="btn g" id="th" style="padding:6px 12px;font-size:13px">Theme</button></div>
+
+<header>
+<div class="eyebrow">Prompt Engineering Guide</div>
+<h1>The Anime Film Prompt: Learn It, Use It, Make It Yours</h1>
+<p class="lead">A practical guide to the “People Come and Go” master prompt. Understand why it works, copy ready-to-use versions, build your own, and download everything.</p>
+<div class="by">Created by <b>Kum Unorthodox</b></div>
+<div class="row"><button class="btn" id="dlAll">Download all prompts (.txt)</button><button class="btn g" id="dlPage">Download this guide (.html)</button><span class="msg" id="m0"></span></div>
+</header>
+
+<h2>Why this prompt works</h2>
+<p>Five principles you can reuse in any creative prompt.</p>
+<div class="grid">
+<div class="card"><span class="n">01</span><b>Assign a role</b><span>Instead of a generic assistant, the AI becomes a full anime studio: director, animator, designer, sound artist. This raises the quality bar.</span></div>
+<div class="card"><span class="n">02</span><b>Fix the specs</b><span>Duration, aspect ratio, resolution and frame rate are stated up front, so the AI never has to guess.</span></div>
+<div class="card"><span class="n">03</span><b>Time every shot</b><span>Each shot has a time range and a clear purpose. The story stays controlled and easy to follow.</span></div>
+<div class="card"><span class="n">04</span><b>Work in stages</b><span>Reference design first, then storyboard, animation, editing and review. Smaller steps give better results.</span></div>
+<div class="card"><span class="n">05</span><b>Set honest rules</b><span>“Never claim something is rendered if it is not” prevents false outputs and builds trust.</span></div>
+</div>
+<div class="tip">Pro tip: start with Stage A only. Lock the character and environment first, then reuse them in every later step for consistency.</div>
+
+<h2>Ready-to-use versions</h2>
+<p>Choose a version, then copy or download it.</p>
+<div class="tabs" id="tabs"></div>
+<p id="desc"></p>
+<pre id="out"></pre>
+<div class="row"><button class="btn" id="cp">Copy</button><button class="btn g" id="dl">Download (.txt)</button><span class="msg" id="m1"></span></div>
+
+<h2>Build your own version</h2>
+<p>Change the details below. The prompt updates instantly.</p>
+<div class="card">
+<label>Film title</label><input id="f_t" value="PEOPLE COME AND GO">
+<label>Main character</label><input id="f_c" value="a young woman with short dark hair, an oversized coat and a knitted scarf">
+<label>Location</label><input id="f_l" value="a bus stop on a snowy winter night">
+<label>Theme</label><input id="f_e" value="loneliness, memories and moving on">
+<label>Final on-screen message</label><textarea id="f_m" rows="3">PEOPLE COME AND GO.
+MEMORIES STAY.
+LIFE MOVES ON.</textarea>
+<label>Duration (seconds)</label>
+<select id="f_d"><option>15</option><option selected>30</option><option>45</option><option>60</option></select>
+<div class="row"><button class="btn" id="cp2">Copy</button><button class="btn g" id="dl2">Download (.txt)</button><span class="msg" id="m2"></span></div>
+</div>
+<pre id="out2"></pre>
+
+<h2>Tutorials</h2>
+<p>Short lessons to go from beginner to confident. Tap a lesson to open it.</p>
+<details open><summary>Tutorial 1: Anatomy of the master prompt</summary>
+<ol>
+<li><b>Role:</b> “You are an elite Japanese anime studio…” sets the quality level.</li>
+<li><b>Specs:</b> duration, 9:16, 1080x1920, 24 FPS.</li>
+<li><b>Story:</b> one clear idea, told visually, with no dialogue.</li>
+<li><b>Look:</b> palette, medium, depth, lighting. Present is cold, memory is warm.</li>
+<li><b>Character rules:</b> list what must never change (face, hair, coat, scarf).</li>
+<li><b>Shots:</b> time range plus purpose for each shot.</li>
+<li><b>Rules:</b> what to avoid, and the honesty clause.</li>
+</ol></details>
+<details><summary>Tutorial 2: Create your character in 5 steps</summary>
+<ol>
+<li>Paste the <b>Stage A</b> prompt into an image-capable AI.</li>
+<li>Ask for front, side and three-quarter views on one sheet.</li>
+<li>Pick the best result and save it as your master reference.</li>
+<li>Attach this image to every later prompt and say: “Keep this exact character design.”</li>
+<li>If the face drifts, regenerate using the reference plus a short correction.</li>
+</ol></details>
+<details><summary>Tutorial 3: Turn the storyboard into video</summary>
+<ol>
+<li>Generate the <b>Storyboard</b> version and review all 7 shots.</li>
+<li>Take one shot at a time. Use the <b>Video Tool Prompt</b> pattern for each.</li>
+<li>Upload your character reference as the first frame or image reference.</li>
+<li>Generate 5 to 10 second clips. Keep camera moves slow and simple.</li>
+<li>Re-run weak clips instead of fixing them later.</li>
+</ol></details>
+<details><summary>Tutorial 4: Edit, sound and final text</summary>
+<ol>
+<li>Join the clips in a 9:16 timeline at 24 or 30 FPS.</li>
+<li>Use short cross-dissolves only. The film should feel calm.</li>
+<li>Add soft piano, wind and snow ambience. Keep music below the ambience.</li>
+<li>Add the final text as a title layer. AI video often misspells text, so type it yourself.</li>
+<li>Hold the last frame for 3 seconds, then fade to black.</li>
+</ol></details>
+<details><summary>Tutorial 5: Adapt it to your own story</summary>
+<ol>
+<li>Keep the structure: calm opening, trigger, memory, reality, ending message.</li>
+<li>Change the character, place, season and theme in the builder above.</li>
+<li>Keep the palette contrast between present and memory.</li>
+<li>Write your own closing message in three short lines.</li>
+</ol></details>
+<details><summary>Common mistakes to avoid</summary>
+<ol>
+<li>Asking for the whole film in one generation. Use stages.</li>
+<li>Changing the character description between prompts.</li>
+<li>Too many camera moves in one shot.</li>
+<li>Letting the AI generate the final text. Add it in an editor.</li>
+<li>Vague emotion words. Describe small actions, like eyes slowly following the couple.</li>
+</ol></details>
+
+<h2>How to use it</h2>
+<ol>
+<li>Pick a version above, copy it and paste it into Claude or any AI assistant.</li>
+<li>Begin with <b>Stage A</b>. Review the character and environment references.</li>
+<li>Reply: “Continue with Stage B using the same references.” Repeat for each stage.</li>
+<li>Take each approved scene into a video tool such as Runway, Kling or Veo.</li>
+<li>Edit, add sound and the final text in your preferred editor.</li>
+</ol>
+
+<h2>References</h2>
+<p>Official sites and learning resources. Tools and features change, so check each site for current details.</p>
+<div class="ref">
+<div class="card"><b>Prompt writing</b><span><a href="https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview" target="_blank" rel="noopener">Claude prompt engineering guide</a>: official techniques for clear, detailed prompts.</span></div>
+<div class="card"><b>AI video tools</b><span><a href="https://runwayml.com" target="_blank" rel="noopener">Runway</a> · <a href="https://klingai.com" target="_blank" rel="noopener">Kling</a> · <a href="https://deepmind.google/models/veo/" target="_blank" rel="noopener">Google Veo</a></span></div>
+<div class="card"><b>AI image tools (character sheets)</b><span><a href="https://www.midjourney.com" target="_blank" rel="noopener">Midjourney</a> · <a href="https://openai.com" target="_blank" rel="noopener">OpenAI</a></span></div>
+<div class="card"><b>Video editing</b><span><a href="https://www.capcut.com" target="_blank" rel="noopener">CapCut</a> · <a href="https://www.blackmagicdesign.com/products/davinciresolve" target="_blank" rel="noopener">DaVinci Resolve</a></span></div>
+<div class="card"><b>Animation theory</b><span><a href="https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation" target="_blank" rel="noopener">12 principles of animation</a>: timing, easing, anticipation and follow-through, used in the prompt.</span></div>
+</div>
+
+<footer>Created by <b>Kum Unorthodox</b><br>Instagram: <b>@kum_unorthodox</b></footer>
+</div>
+
+<script>
+var V=[
+{n:"Short Master",f:"short-master",d:"The complete film in one compact prompt. Best for first-time users.",t:function(){return "You are an elite Japanese anime studio (director, animator, character designer, background artist, cinematographer, sound designer).\n\nCreate an original 30-second vertical (9:16, 1080x1920, 24 FPS) emotional anime short called \"PEOPLE COME AND GO\".\n\nStory: A young woman waits at a bus stop on a snowy night. Around her, two couples and two friends enjoy life. She remembers her own past in warm golden memory scenes. Reality returns: the people around her are strangers. A bus arrives, everyone leaves, and she remains alone.\n\nLook: premium 2D Japanese anime, painted detailed backgrounds, foreground, middle-ground and background depth, snow at multiple depths. Present: midnight blue, grey, amber streetlights. Memories: golden, peach, dreamy.\n\nCharacter: short dark hair, oversized coat, knitted scarf, boots. Keep face, hair, coat and scarf identical in every shot.\n\nShots: 1) 0-4s wide snowy street, camera moves to the bus stop. 2) 4-8s couples and friends, each animated differently. 3) 8-11s close-up of her eyes. 4) 11-15s warm memories. 5) 15-19s back to reality, strangers, she is alone. 6) 19-24s bus arrives, people board, bus leaves. 7) 24-30s empty stop, camera pulls back, text: \"PEOPLE COME AND GO. MEMORIES STAY. LIFE MOVES ON.\" then fade to black.\n\nRules: real animation (blinking, breathing, hair, scarf, snow), purposeful camera, no exaggerated emotion. Work in stages. Never claim something is rendered if it is not. Start with Stage A: character and environment reference."}},
+{n:"Stage A: References",f:"stage-a-references",d:"Character sheet and environment design only. Always do this first.",t:function(){return "Act as an anime character designer and background artist.\n\nCreate a master character reference for an original adult anime woman: short dark hair, expressive eyes, slim proportions, oversized muted winter coat, knitted scarf, winter boots.\n\nInclude: front, side, three-quarter and full-body views, a facial expression sheet, clothing details, hair design and colour palette.\n\nThen design the environment: a quiet city bus stop on a snowy night with a shelter, bench, bus stop sign, glass reflections, wet road, distant buildings with warm windows, streetlights and light fog. Show foreground, middle-ground and background layers.\n\nPalette: midnight blue, cool grey, white snow, amber light. Memory palette: golden and peach.\n\nKeep every design consistent. Do not copy any existing character or film."}},
+{n:"Storyboard",f:"storyboard",d:"A shot-by-shot plan without generating video. Ideal for planning.",t:function(){return "Act as an anime film director and storyboard artist.\n\nCreate a detailed 7-shot storyboard for a 30-second 9:16 anime short called \"PEOPLE COME AND GO\" (a woman at a snowy bus stop remembers her past, then realises everyone around her is a stranger).\n\nFor each shot provide: exact time range, camera position and movement, character positions, character animation, environment animation, lighting and colours, and the emotion.\n\nShot times: 0-4, 4-8, 8-11, 11-15, 15-19, 19-24, 24-30 seconds.\n\nEnd with the text: PEOPLE COME AND GO. MEMORIES STAY. LIFE MOVES ON.\n\nKeep spatial continuity clear between shots."}},
+{n:"Code Animation",f:"code-animation",d:"No video tool? Ask the AI to build the animation as an HTML file.",t:function(){return "Create a 30-second animated scene as a single HTML file using canvas or SVG with JavaScript.\n\nScene: a snowy bus stop at night in an anime painting style. Layered parallax snowfall (3 depths), glowing amber streetlights, a girl silhouette with moving scarf and hair, a bus with headlights arriving and leaving, soft fog.\n\nTimeline: 0-4s establishing, 4-15s quiet emotional moment, 15-24s bus arrives and leaves, 24-30s final text \"PEOPLE COME AND GO. MEMORIES STAY. LIFE MOVES ON.\" then fade to black.\n\nUse easing, a vertical 9:16 layout and no external libraries. Add a Replay button."}},
+{n:"Video Tool Prompt",f:"video-tool-prompt",d:"A short single-shot prompt for Runway, Kling, Veo and similar tools.",t:function(){return "Anime style, cinematic 9:16. A woman with short dark hair, an oversized coat and a knitted scarf stands beside a bench at a snowy bus stop at night. Snow falls at multiple depths, warm amber streetlights, deep blue shadows, wet reflective road. Slow dolly-in, hair and scarf moving gently in the wind. Subtle breathing and blinking. Painterly background, soft film lighting, emotional mood."}}
+];
+var i=0,tabs=document.getElementById('tabs'),out=document.getElementById('out'),dls=null;
+function g(id){return document.getElementById(id).value}
+function build(){var d=+g('f_d');return "You are an elite Japanese anime studio (director, animator, character designer, background artist, cinematographer, sound designer).\n\nCreate an original "+d+"-second vertical (9:16, 1080x1920, 24 FPS) emotional anime short called \""+g('f_t')+"\".\n\nMain character: "+g('f_c')+". Keep the design identical in every shot.\nLocation: "+g('f_l')+".\nTheme: "+g('f_e')+".\n\nStructure: 1) establishing wide shot, 2) the world around her, 3) close-up of her eyes, 4) warm memory fragments, 5) return to reality, 6) a key event that changes the scene, 7) final shot with the message below. Scale all timings to "+d+" seconds.\n\nFinal text: \""+g('f_m').replace(/\n/g,' ')+"\" then fade to black.\n\nLook: premium 2D anime, painted layered backgrounds, depth and parallax, natural animation (blinking, breathing, hair, cloth, weather), purposeful camera, subtle emotion. Present scenes cool and muted, memories warm and golden.\n\nWork in stages. Never claim anything is rendered if it is not. Start with Stage A: character and environment reference."}
+function show(){for(var k=0;k<V.length;k++)tabs.children[k].className=k==i?'on':'';out.textContent=V[i].t();document.getElementById('desc').textContent=V[i].d}
+V.forEach(function(v,k){var b=document.createElement('button');b.textContent=v.n;b.onclick=function(){i=k;show()};tabs.appendChild(b)});
+function flash(id,t){var e=document.getElementById(id);e.textContent=t;setTimeout(function(){e.textContent=''},2200)}
+function copy(txt,id){function fb(){var t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand('copy');flash(id,'Copied')}catch(e){flash(id,'Select the text to copy')}document.body.removeChild(t)}
+try{navigator.clipboard.writeText(txt).then(function(){flash(id,'Copied')},fb)}catch(e){fb()}}
+function save(name,data,id){if(!dls){flash(id,'Download is unavailable here. Use Copy.');return}
+dls.save({filename:name,data:data}).then(function(){flash(id,'Saved')},function(){flash(id,'Download cancelled')})}
+function all(){return "THE ANIME FILM PROMPT GUIDE\nCreated by Kum Unorthodox (@kum_unorthodox)\n\n"+V.map(function(v){return "==== "+v.n.toUpperCase()+" ====\n"+v.t()}).join("\n\n")}
+document.getElementById('cp').onclick=function(){copy(out.textContent,'m1')};
+document.getElementById('dl').onclick=function(){save(V[i].f+".txt",out.textContent+"\n\nCreated by Kum Unorthodox (@kum_unorthodox)\n",'m1')};
+document.getElementById('cp2').onclick=function(){copy(build(),'m2')};
+document.getElementById('dl2').onclick=function(){save("custom-anime-prompt.txt",build()+"\n\nCreated by Kum Unorthodox (@kum_unorthodox)\n",'m2')};
+document.getElementById('dlAll').onclick=function(){save("anime-film-prompts-kum-unorthodox.txt",all(),'m0')};
+document.getElementById('dlPage').onclick=function(){save("anime-film-prompt-guide.html","<!DOCTYPE html>\n"+document.documentElement.outerHTML,'m0')};
+function upd(){document.getElementById('out2').textContent=build()}
+['f_t','f_c','f_l','f_e','f_m','f_d'].forEach(function(id){document.getElementById(id).oninput=upd});
+document.getElementById('th').onclick=function(){var r=document.documentElement,dk=getComputedStyle(r).getPropertyValue('--bg').trim()=='#0c121c';r.setAttribute('data-theme',dk?'light':'dark')};
+show();upd();
+try{claude.use("downloads").then(function(d){dls=d})}catch(e){}
+</script>
+</body>
+</html>
